@@ -1,0 +1,21 @@
+# CSV files (terlalu besar untuk di-push, download dari Kaggle)
+*.csv
+
+# SQL Server backup files
+*.bak
+*.mdf
+*.ldf
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Power BI auto-save
+*.pbix.bak
+
+# Temporary files
+*.tmp
+*.log
